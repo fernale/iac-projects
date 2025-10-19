@@ -1,0 +1,30 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Terraform variable override files
+*.tfvars
+
+# Sensitive output (like SSH keys)
+*.pem
+
+# Local execution lock files
+.terraform.lock.hcl
+
+# Directory for local Terraform data
+.terraform/
+
+# Plan and output files
+*.plan
+*.out
+
+# Editor/IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# System-specific files
+Thumbs.db

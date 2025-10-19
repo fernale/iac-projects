@@ -1,7 +1,7 @@
 
 provider "aws" {
   region  = var.region_name
-  profile = "default"
+  profile = var.profile
 }
 
 # IAM for SSM
